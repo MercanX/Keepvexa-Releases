@@ -1,0 +1,10 @@
+# Bu depoda yalnızca açıkça seçilen kullanıcı belgeleri izlenir.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/SUPPORT.md
+!/SECURITY.md
+!/docs/
+/docs/*
+!/docs/installation.md
