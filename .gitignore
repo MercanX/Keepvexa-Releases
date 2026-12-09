@@ -1,0 +1,10 @@
+# Only explicitly selected public documentation paths are tracked.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/SUPPORT.md
+!/SECURITY.md
+!/docs/
+/docs/*
+!/docs/installation.md
